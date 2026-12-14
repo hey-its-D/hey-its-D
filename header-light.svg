@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="Uwuh — hey-its-D">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d0d7de" opacity="0.85"/>
+    </pattern>
+    <radialGradient id="maskFade" cx="72%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotMask">
+      <rect width="900" height="210" fill="url(#maskFade)"/>
+    </mask>
+    <radialGradient id="glow" cx="75%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d0d7de" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#d0d7de" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes breathe {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-900px); }
+        100% { transform: translateX(900px); }
+      }
+      .eyebrow {
+        font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        letter-spacing: 2.4px;
+        fill: #656d76;
+      }
+      .name {
+        font: 800 52px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        letter-spacing: -1.5px;
+        fill: #1f2328;
+      }
+      .cursor {
+        font: 700 46px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #0969da;
+        animation: blink 1.15s step-end infinite;
+      }
+      .desc {
+        font: 400 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        fill: #57606a;
+      }
+      .glow-layer {
+        animation: breathe 6s ease-in-out infinite;
+      }
+      .sweep-line {
+        animation: sweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="210" fill="#ffffff"/>
+  <rect width="900" height="210" fill="url(#dots)" mask="url(#dotMask)"/>
+  <rect width="900" height="210" fill="url(#glow)" class="glow-layer"/>
+
+  <text x="12" y="44" class="eyebrow">HEY-ITS-D  /  SYSTEMS &amp; AUTOMATION</text>
+  <text x="10" y="114" class="name">Uwuh</text>
+  <text x="156" y="114" class="cursor">_</text>
+  <text x="12" y="154" class="desc">Building native Rust binaries, Chromium CDP bridges, and local-first AI tooling.</text>
+
+  <line x1="12" y1="194" x2="888" y2="194" stroke="#d8dee4" stroke-width="1"/>
+  <rect x="12" y="193.5" width="876" height="1.5" fill="url(#sweepGrad)" class="sweep-line"/>
+</svg>
