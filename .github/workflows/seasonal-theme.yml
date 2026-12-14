@@ -1,0 +1,49 @@
+name: Update Seasonal Profile Theme
+
+on:
+  schedule:
+    # Runs at 00:00 UTC on the 1st of every month (automatically switches Dec/Mar/Jun/Sep)
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+    inputs:
+      season:
+        description: 'Season theme to render (auto detects current month)'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - winter
+          - spring
+          - summer
+          - autumn
+
+permissions:
+  contents: write
+
+jobs:
+  update-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate seasonal SVG & README
+        run: node scripts/update-season.mjs --season "${{ inputs.season || 'auto' }}"
+
+      - name: Commit & push if season changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/hero-banner.svg assets/footer-wave.svg
+          if git diff --cached --quiet; then
+            echo "No seasonal changes to commit."
+          else
+            git commit -m "chore: update seasonal profile theme (${{ inputs.season || 'auto' }})"
+            git push
+          fi
