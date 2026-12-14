@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="Uwuh (hey-its-D) WINTER Profile">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="52%" stop-color="#0b1a30"/>
+      <stop offset="100%" stop-color="#153254"/>
+    </linearGradient>
+    <linearGradient id="auroraGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="68%" stop-color="#34d399" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambient" cx="82%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="580" rx="22" ry="22"/>
+    </clipPath>
+    <style>
+      @keyframes fallSway {
+        0% { transform: translate3d(0px, 0px, 0px); opacity: 0; }
+        10% { opacity: 1; }
+        50% { transform: translate3d(24px, 300px, 0px); }
+        88% { opacity: 0.9; }
+        100% { transform: translate3d(-12px, 610px, 0px); opacity: 0; }
+      }
+      @keyframes riseGlow {
+        0% { transform: translate3d(0px, 0px, 0px); opacity: 0; }
+        18% { opacity: 0.85; }
+        50% { transform: translate3d(-18px, -300px, 0px); opacity: 0.9; }
+        100% { transform: translate3d(14px, -605px, 0px); opacity: 0; }
+      }
+      @keyframes auroraPulse {
+        0%, 100% { transform: translateY(0px) scaleY(1); opacity: 0.55; }
+        50% { transform: translateY(-10px) scaleY(1.08); opacity: 0.8; }
+      }
+      .mono {
+        font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        letter-spacing: 2px;
+        fill: #bae6fd;
+      }
+      .hero-name {
+        font: 800 66px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        fill: #ffffff;
+        letter-spacing: -1.5px;
+      }
+      .hero-handle {
+        font: 500 22px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #38bdf8;
+      }
+      .hero-bio {
+        font: 400 19px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        fill: #cbd5e1;
+      }
+      .bar-label {
+        font: 600 13.5px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        fill: #f1f5f9;
+      }
+      .bar-sub {
+        font: 400 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #94a3b8;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="580" fill="url(#sky)"/>
+    <rect width="1200" height="580" fill="url(#ambient)"/>
+    <circle cx="90" cy="52" r="1.1" fill="#ffffff" opacity="0.28"/>
+    <circle cx="175" cy="88" r="0.8" fill="#ffffff" opacity="0.42"/>
+    <circle cx="260" cy="42" r="1.3" fill="#ffffff" opacity="0.56"/>
+    <circle cx="355" cy="112" r="0.9" fill="#ffffff" opacity="0.70"/>
+    <circle cx="440" cy="64" r="1.2" fill="#ffffff" opacity="0.28"/>
+    <circle cx="530" cy="38" r="0.8" fill="#ffffff" opacity="0.42"/>
+    <circle cx="615" cy="95" r="1.4" fill="#ffffff" opacity="0.56"/>
+    <circle cx="710" cy="48" r="1" fill="#ffffff" opacity="0.70"/>
+    <circle cx="795" cy="118" r="0.85" fill="#ffffff" opacity="0.28"/>
+    <circle cx="885" cy="58" r="1.2" fill="#ffffff" opacity="0.42"/>
+    <circle cx="965" cy="84" r="0.9" fill="#ffffff" opacity="0.56"/>
+    <circle cx="1110" cy="46" r="1.15" fill="#ffffff" opacity="0.70"/>
+    <circle cx="1155" cy="134" r="0.8" fill="#ffffff" opacity="0.28"/>
+    <circle cx="140" cy="148" r="0.95" fill="#ffffff" opacity="0.42"/>
+    <circle cx="485" cy="138" r="0.85" fill="#ffffff" opacity="0.56"/>
+    <circle cx="760" cy="156" r="1.05" fill="#ffffff" opacity="0.70"/>
+    
+    <!-- Aurora borealis ribbons -->
+    <g style="animation: auroraPulse 9s ease-in-out infinite;">
+      <path d="M-40,175 Q240,95 540,165 T1240,115 L1240,245 Q920,210 610,255 T-40,235 Z" fill="url(#auroraGrad)" opacity="0.55"/>
+    </g>
+    <!-- Crescent moon -->
+    <circle cx="1010" cy="118" r="42" fill="#e0f2fe" opacity="0.9"/>
+    <circle cx="992" cy="108" r="39" fill="#0b1a30"/>
+    <!-- Snow-capped mountain layers -->
+    <path d="M0,435 L140,320 L270,395 L430,285 L610,390 L790,265 L960,370 L1100,295 L1200,360 L1200,580 L0,580 Z" fill="#16324f"/>
+    <path d="M430,285 L478,318 L452,324 L430,308 L404,322 L386,318 Z" fill="#e0f2fe" opacity="0.35"/>
+    <path d="M790,265 L846,304 L816,310 L790,292 L760,308 L740,304 Z" fill="#e0f2fe" opacity="0.4"/>
+    <path d="M0,475 Q210,415 440,468 T920,445 T1200,462 L1200,580 L0,580 Z" fill="#0d2238"/>
+    <path d="M0,518 Q320,480 650,514 T1200,498 L1200,580 L0,580 Z" fill="#071424"/>
+    <!-- Pine silhouettes & cabin glow -->
+    <path d="M935,488 L952,442 L969,488 Z M962,492 L982,430 L1002,492 Z M1055,494 L1074,436 L1093,494 Z M1088,496 L1104,452 L1120,496 Z" fill="#071424"/>
+    <rect x="1014" y="468" width="32" height="22" rx="2" fill="#071424"/>
+    <polygon points="1010,468 1030,452 1050,468" fill="#071424"/>
+    <rect x="1025" y="474" width="10" height="9" rx="1" fill="#fbbf24" opacity="0.92"/>
+    <g style="animation: fallSway 6.2s linear -0.1s infinite;"><circle cx="42" cy="-14" r="3.08" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 8.4s linear -2.3s infinite;"><circle cx="95" cy="-14" r="1.96" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 5.8s linear -1.2s infinite;"><circle cx="148" cy="-14" r="3.50" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 7.6s linear -3.8s infinite;"><circle cx="202" cy="-14" r="2.24" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 6.5s linear -0.5s infinite;"><circle cx="258" cy="-14" r="2.80" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 9.1s linear -4.1s infinite;"><circle cx="312" cy="-14" r="1.82" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 6s linear -2s infinite;"><circle cx="366" cy="-14" r="3.22" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 7.9s linear -1s infinite;"><circle cx="420" cy="-14" r="2.38" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 5.5s linear -3.2s infinite;"><circle cx="474" cy="-14" r="3.36" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8.6s linear -0.7s infinite;"><circle cx="528" cy="-14" r="2.10" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 6.8s linear -2.7s infinite;"><circle cx="582" cy="-14" r="2.80" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 7.4s linear -4.5s infinite;"><circle cx="636" cy="-14" r="2.52" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 5.9s linear -1.6s infinite;"><circle cx="690" cy="-14" r="3.22" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 8.8s linear -3s infinite;"><circle cx="744" cy="-14" r="1.96" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 6.4s linear -0.3s infinite;"><circle cx="798" cy="-14" r="2.94" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 7.7s linear -2.4s infinite;"><circle cx="852" cy="-14" r="2.38" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 5.7s linear -4s infinite;"><circle cx="906" cy="-14" r="3.36" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 8.2s linear -1.4s infinite;"><circle cx="960" cy="-14" r="2.10" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 6.6s linear -3.5s infinite;"><circle cx="1014" cy="-14" r="2.80" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 7.3s linear -0.9s infinite;"><circle cx="1068" cy="-14" r="2.52" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 6.1s linear -2.8s infinite;"><circle cx="1122" cy="-14" r="3.22" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8.5s linear -1.9s infinite;"><circle cx="1170" cy="-14" r="2.10" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 9.4s linear -5.1s infinite;"><circle cx="70" cy="-14" r="1.68" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 6.9s linear -4.8s infinite;"><circle cx="176" cy="-14" r="2.66" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8.1s linear -5.5s infinite;"><circle cx="284" cy="-14" r="1.96" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 6.3s linear -4.4s infinite;"><circle cx="392" cy="-14" r="2.94" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 9s linear -5.9s infinite;"><circle cx="500" cy="-14" r="1.82" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 6.7s linear -5s infinite;"><circle cx="608" cy="-14" r="2.66" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 8.3s linear -4.7s infinite;"><circle cx="716" cy="-14" r="2.10" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 6s linear -5.3s infinite;"><circle cx="824" cy="-14" r="3.08" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8.9s linear -4.2s infinite;"><circle cx="932" cy="-14" r="1.96" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 6.5s linear -5.7s infinite;"><circle cx="1040" cy="-14" r="2.80" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 7.8s linear -4.9s infinite;"><circle cx="1146" cy="-14" r="2.38" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 7.2s linear -2.6s infinite;"><circle cx="122" cy="-14" r="2.52" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 5.6s linear -3.7s infinite;"><circle cx="338" cy="-14" r="3.08" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 7.5s linear -1.8s infinite;"><circle cx="554" cy="-14" r="2.38" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 6.2s linear -3.9s infinite;"><circle cx="770" cy="-14" r="2.94" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 7.1s linear -2.1s infinite;"><circle cx="986" cy="-14" r="2.52" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 5.8s linear -3.3s infinite;"><circle cx="1094" cy="-14" r="3.22" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8.7s linear -1.5s infinite;"><circle cx="230" cy="-14" r="1.96" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 7s linear -2.9s infinite;"><circle cx="446" cy="-14" r="2.66" fill="#ffffff" opacity="0.62"/></g>
+    <g style="animation: fallSway 5.4s linear -0.8s infinite;"><circle cx="662" cy="-14" r="3.36" fill="#ffffff" opacity="0.38"/></g>
+    <g style="animation: fallSway 8s linear -3.6s infinite;"><circle cx="878" cy="-14" r="2.24" fill="#ffffff" opacity="0.9"/></g>
+    <g style="animation: fallSway 6.9s linear -4.6s infinite;"><circle cx="1004" cy="-14" r="2.66" fill="#ffffff" opacity="0.62"/></g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="578.5" rx="22" ry="22" fill="none" stroke="#1c3858" stroke-width="1.5"/>
+
+    <!-- Top seasonal status indicator -->
+    <circle cx="80" cy="76" r="5" fill="#38bdf8"/>
+    <circle cx="80" cy="76" r="10" fill="#38bdf8" opacity="0.22"/>
+    <text x="102" y="80" class="mono">WINTER  /  SEASONAL EDITION</text>
+
+    <!-- Main typography -->
+    <text x="74" y="182" class="hero-name">Uwuh</text>
+    <text x="272" y="182" class="hero-handle">@hey-its-D</text>
+
+    <text x="76" y="232" class="hero-bio">Systems &amp; automation developer building lightweight Chromium bridges,</text>
+    <text x="76" y="262" class="hero-bio">local-first MCP servers, and zero-dependency Rust tooling.</text>
+
+    <!-- Frosted bottom capability bar -->
+    <rect x="74" y="458" width="1052" height="68" rx="14" fill="#081220" fill-opacity="0.78" stroke="#1c3858" stroke-width="1"/>
+
+    <!-- Col 1 -->
+    <path d="M112,482 l10,-6 l10,6 v12 l-10,6 l-10,-6 z" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="148" y="488" class="bar-label">Rust Native Binaries</text>
+    <text x="148" y="507" class="bar-sub">Single executable, zero runtime bloat</text>
+
+    <line x1="425" y1="472" x2="425" y2="512" stroke="#1c3858" stroke-width="1"/>
+
+    <!-- Col 2 -->
+    <circle cx="462" cy="492" r="10" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="462" cy="492" r="3.5" fill="#38bdf8"/>
+    <text x="488" y="488" class="bar-label">Chromium CDP</text>
+    <text x="488" y="507" class="bar-sub">Real browser sessions &amp; overlays</text>
+
+    <line x1="775" y1="472" x2="775" y2="512" stroke="#1c3858" stroke-width="1"/>
+
+    <!-- Col 3 -->
+    <rect x="802" y="482" width="20" height="20" rx="4" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+    <path d="M808,492 h8 M812,488 v8" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="838" y="488" class="bar-label">Model Context Protocol</text>
+    <text x="838" y="507" class="bar-sub">Open-source AGPL-3.0 workflows</text>
+  </g>
+</svg>

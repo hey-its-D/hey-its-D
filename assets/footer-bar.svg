@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Seasonal Footer">
+  <defs>
+    <clipPath id="fclip">
+      <rect x="0" y="0" width="1200" height="72" rx="14" ry="14"/>
+    </clipPath>
+    <style>
+      .ftext {
+        font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        letter-spacing: 1.6px;
+        fill: #bae6fd;
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="72" fill="#081220"/>
+    <path d="M0,38 C280,66 560,12 860,44 C1020,60 1120,34 1200,26 L1200,72 L0,72 Z" fill="#0b1a30" opacity="0.65"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="14" ry="14" fill="none" stroke="#1c3858" stroke-width="1.5"/>
+    <text x="600" y="41" text-anchor="middle" class="ftext">ACTIVE THEME: WINTER  /  AUTO-UPDATES EVERY SEASON VIA GITHUB ACTIONS</text>
+  </g>
+</svg>

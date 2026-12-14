@@ -33,14 +33,14 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Generate seasonal SVG & README
+      - name: Generate seasonal SVGs & README
         run: node scripts/update-season.mjs --season "${{ inputs.season || 'auto' }}"
 
       - name: Commit & push if season changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/hero-banner.svg assets/footer-wave.svg
+          git add README.md assets/hero-scene.svg assets/featured-work.svg assets/footer-bar.svg
           if git diff --cached --quiet; then
             echo "No seasonal changes to commit."
           else
