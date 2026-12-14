@@ -427,6 +427,91 @@ function buildFeaturedWorkSvg(theme) {
 `;
 }
 
+function buildTerminalSvg(season, theme) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Neofetch Terminal Profile Card">
+  <defs>
+    <clipPath id="termclip">
+      <rect x="0" y="0" width="1200" height="310" rx="18" ry="18"/>
+    </clipPath>
+    <style>
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .tbar {
+        font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #64748b;
+      }
+      .prompt {
+        font: 600 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: ${theme.accent};
+      }
+      .cmd {
+        font: 500 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #e2e8f0;
+      }
+      .tkey {
+        font: 700 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: ${theme.accent};
+      }
+      .tval {
+        font: 400 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        fill: #cbd5e1;
+      }
+      .cursor {
+        animation: blink 1.1s step-end infinite;
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#termclip)">
+    <rect width="1200" height="310" fill="#090d16"/>
+    <rect width="1200" height="38" fill="#0d1320"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="${theme.border}" stroke-width="1"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="18" ry="18" fill="none" stroke="${theme.border}" stroke-width="1.5"/>
+
+    <!-- Window controls -->
+    <circle cx="24" cy="19" r="5.5" fill="#ef4444" opacity="0.85"/>
+    <circle cx="42" cy="19" r="5.5" fill="#f59e0b" opacity="0.85"/>
+    <circle cx="60" cy="19" r="5.5" fill="#10b981" opacity="0.85"/>
+    <text x="600" y="23" text-anchor="middle" class="tbar">uwuh@hey-its-D: ~ (zsh)</text>
+
+    <!-- Left geometric emblem -->
+    <rect x="44" y="62" width="212" height="212" rx="16" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
+    <path d="M106,104 L156,104 C194,104 216,128 216,168 C216,208 194,232 156,232 L106,232 Z" fill="none" stroke="${theme.accent}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M130,132 L154,132 C176,132 188,146 188,168 C188,190 176,204 154,204 L130,204 Z" fill="${theme.accent}" opacity="0.22"/>
+    <circle cx="106" cy="168" r="7" fill="${theme.accent}"/>
+
+    <!-- Right neofetch rows -->
+    <text x="296" y="78" class="prompt">uwuh@hey-its-D</text>
+    <text x="422" y="78" class="cmd">~ % fetch --profile</text>
+    <line x1="296" y1="90" x2="1152" y2="90" stroke="${theme.border}" stroke-width="1"/>
+
+    <text x="296" y="118" class="tkey">user</text>
+    <text x="412" y="118" class="tval">Uwuh (@hey-its-D)</text>
+
+    <text x="296" y="144" class="tkey">focus</text>
+    <text x="412" y="144" class="tval">Autonomous AI Tooling, Chromium CDP Bridges, Native Rust</text>
+
+    <text x="296" y="170" class="tkey">flagship</text>
+    <text x="412" y="170" class="tval">Browser Bridge (hey-its-D/browser-bridge)</text>
+
+    <text x="296" y="196" class="tkey">stack</text>
+    <text x="412" y="196" class="tval">Rust, JavaScript (ES2024 / MV3), TypeScript, Node.js, Linux</text>
+
+    <text x="296" y="222" class="tkey">license</text>
+    <text x="412" y="222" class="tval">GNU AGPL-3.0-or-later (Open Source)</text>
+
+    <text x="296" y="248" class="tkey">season</text>
+    <text x="412" y="248" class="tval">${escapeXml(theme.label)}</text>
+
+    <text x="296" y="278" class="prompt">uwuh@hey-its-D</text>
+    <text x="422" y="278" class="cmd">~ %</text>
+    <rect x="454" y="265" width="9" height="16" fill="${theme.accent}" class="cursor"/>
+  </g>
+</svg>
+`;
+}
+
 function buildFooterSvg(theme) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Seasonal Footer">
   <defs>
@@ -456,6 +541,16 @@ function buildReadme(theme) {
 
 <img src="assets/hero-scene.svg" alt="Uwuh (hey-its-D) Seasonal Hero" width="100%" />
 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=${theme.cardTitle}&center=true&vCenter=true&width=720&height=44&lines=Building+Universal+Chromium+Bridges+for+AI+Agents;Single-Binary+Rust+MCP+Servers+%26+Zero-Bloat+Tooling;Open-Source+Software+Under+GNU+AGPL-3.0" alt="Typing SVG" />
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/terminal-card.svg" alt="Neofetch Terminal Profile" width="100%" />
 </div>
 
 <br/>
@@ -469,8 +564,40 @@ function buildReadme(theme) {
 <br/>
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,js,ts,nodejs,html,css,git,github,linux,vscode&theme=dark&perline=10" alt="Tech Stack" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="profile-3d-contrib/profile-season-animate.svg" alt="3D Seasonal Contribution Graph" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hey-its-D/hey-its-D/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hey-its-D/hey-its-D/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/hey-its-D/hey-its-D/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hey-its-D&bg_color=${theme.cardBg}&color=${theme.cardTitle}&line=${theme.cardTitle}&point=${theme.cardText}&area=true&hide_border=false&border_color=${theme.cardBorder}&radius=14" alt="Activity Graph" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=hey-its-D&show_icons=true&hide_border=false&bg_color=${theme.cardBg}&title_color=${theme.cardTitle}&text_color=${theme.cardText}&icon_color=${theme.cardIcon}&border_color=${theme.cardBorder}&border_radius=14" alt="GitHub Stats"/>
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hey-its-D&layout=compact&hide_border=false&bg_color=${theme.cardBg}&title_color=${theme.cardTitle}&text_color=${theme.cardText}&border_color=${theme.cardBorder}&border_radius=14" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=hey-its-D&background=${theme.cardBg}&border=${theme.cardBorder}&stroke=${theme.cardBorder}&ring=${theme.cardTitle}&fire=${theme.cardTitle}&currStreakNum=${theme.cardText}&sideNums=${theme.cardText}&currStreakLabel=${theme.cardTitle}&sideLabels=${theme.cardText}&dates=${theme.cardText}&border_radius=14" alt="GitHub Streak"/>
 </div>
 
 <br/>
@@ -478,7 +605,7 @@ function buildReadme(theme) {
 <details>
 <summary><strong>Seasonal Automation Schedule</strong></summary>
 
-This profile automatically switches its animated scenery, lighting, and color palette on the 1st of every month via [\`.github/workflows/seasonal-theme.yml\`](.github/workflows/seasonal-theme.yml):
+This profile automatically switches its animated scenery, terminal palette, and analytics colors on the 1st of every month via [\`.github/workflows/seasonal-theme.yml\`](.github/workflows/seasonal-theme.yml):
 
 | Months | Season | Scene |
 | :--- | :--- | :--- |
@@ -502,6 +629,7 @@ const theme = THEMES[season];
 
 fs.mkdirSync(ASSETS_DIR, { recursive: true });
 fs.writeFileSync(path.join(ASSETS_DIR, "hero-scene.svg"), buildHeroSvg(season, theme), "utf8");
+fs.writeFileSync(path.join(ASSETS_DIR, "terminal-card.svg"), buildTerminalSvg(season, theme), "utf8");
 fs.writeFileSync(path.join(ASSETS_DIR, "featured-work.svg"), buildFeaturedWorkSvg(theme), "utf8");
 fs.writeFileSync(path.join(ASSETS_DIR, "footer-bar.svg"), buildFooterSvg(theme), "utf8");
 fs.writeFileSync(path.join(ROOT, "README.md"), buildReadme(theme), "utf8");
