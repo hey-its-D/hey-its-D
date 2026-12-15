@@ -6,7 +6,7 @@
 
 ### Selected Work
 
-- **[browser-bridge](https://github.com/hey-its-D/browser-bridge)** — Universal Chromium MCP + CDP bridge letting AI agents drive real browser sessions via a ~1.5 MB standalone Rust binary. `Rust` · `Chromium MV3` · `AGPL-3.0`
+- **[browser-bridge](https://github.com/hey-its-D/browser-bridge)** — Universal Chromium MCP + CDP bridge letting AI agents drive real browser sessions via a ~1.5 MB standalone Rust binary. `Rust` · `Chromium MV3` · `Apache-2.0`
 
 ### Stack
 
